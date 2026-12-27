@@ -79,6 +79,6 @@ The [robustness account](../science/robustness.md) compares complete instruments
 
 Read the [anchor bridge](ANCHOR.md), then follow [M01–M30](MILESTONES.md). For the proof directly, use the [scientific reading route](../science/README.md). The [related-work account](../references/RELATED_WORK.md) separates textbook foundations, inherited research ingredients and this construction. The [verification guide](../verification/README.md) explains what the runnable checks establish.
 
-The output preserves one common unknown target. The source extensions cover the specified isotropic quality mixtures and Pauli-axis noise. The inherited two-copy impossibility and the three-copy construction establish the minimum heralded specimen block. The fixed-block near-pure law identifies the best leading infidelity coefficient. Optimal finite-noise success, minimum coherent memory and hardware advantage remain open.
+The output preserves one common unknown target. The source extensions cover the specified isotropic quality mixtures and Pauli-axis noise. The inherited two-copy impossibility and the three-copy construction establish the minimum heralded specimen block. The fixed-block near-pure law identifies the best leading infidelity coefficient. The [three-pair converse](../science/three-pair-optimum.md) fixes the finite-noise guarantees and the greatest acceptance at those optima. The tradeoff at lower fidelity, minimum coherent memory and hardware advantage remain open.
 
 [Repository overview](../README.md)

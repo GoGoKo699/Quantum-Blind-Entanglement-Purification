@@ -1,6 +1,6 @@
 # Quantum Blind Entanglement Purification
 
-**Can two separated laboratories purify an entangled pair without learning which maximally entangled state they share?** A fixed three-pair local filter raises a shared fidelity floor even when the input noise strengths and axes differ. It preserves the same unknown physical target.
+**Can two separated laboratories purify an entangled pair without learning which maximally entangled state they share?** A fixed three-pair local filter raises a shared fidelity floor even when the input noise strengths and axes differ. It preserves the same unknown physical target. **No three-pair LOCC protocol can guarantee higher conditional fidelity**, even if it accepts arbitrarily rarely. Equality forces the two opposite-chirality branches, up to accepting them less often.
 
 Each laboratory processes its three qubits with a fixed Schur circuit and measures a chiral multiplicity label. Opposite accepted labels leave one physical output qubit at each laboratory. The gate sequence and acceptance rule use neither the target orientation nor the actual input quality.
 
@@ -22,6 +22,7 @@ Here $`s(p)`$ is the success probability per three-pair attempt. Target fidelity
 | Question | Supported result | Account |
 |---|---|---|
 | How small can a blind purification block be? | Three input pairs suffice. The general two-copy impossibility is inherited from Zhao et al. | [Model and threshold](science/model.md) |
+| Could a different local protocol do better? | The filter maximizes worst-case fidelity both for identical isotropic inputs and for the full common-floor promise. At those optima it also maximizes success. | [Three-pair converse and equality](science/three-pair-optimum.md) |
 | What supplies the gain? | Conjugate chiral filters maximize fidelity within paired rank-one Schur multiplicity filters; every real filter in that family gives zero gain. | [Chiral phase](science/chirality.md) |
 | What if strengths and error axes differ? | For independent pairs with maximally mixed marginals and the same unknown target, the filter raises any common fidelity floor above one half. | [Sharp heterogeneous floor](science/anisotropic-noise.md) |
 | How much error can a fixed block remove near purity? | For each $`n\ge3`$, local operations attain the optimal first-order infidelity factor $`1/n`$, even compared with joint operations preserving the clean target. | [Fixed-block limit](science/near-pure-limit.md) |

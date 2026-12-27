@@ -20,6 +20,10 @@ Near purity, each successful level reduces infidelity by a factor approaching th
 
 The constants worsen near the separability boundary. The [finite example](resources.md#a-numerical-budget-example) counts the resulting specimen cost. Near purity, a [larger cyclic block](near-pure-limit.md) can reduce the first-order error by the full specimen count. The input and heralding costs of that block enter the specimen budget separately.
 
+## What rarer acceptance can buy
+
+One could try to guess the unknown orientation from a rare classical record and accept only when confident. The [three-pair bound](three-pair-optimum.md) already permits this strategy. For a guarantee at every orientation, the accepted overlap and the acceptance probability enter the same linear inequality. The equality calculation leaves just two possible successful branches. Discarding one can reduce acceptance without raising the uniform ceiling. This result concerns a single three-input attempt. A different balance of gain and yield could still matter for a long preparation schedule.
+
 ## Real apparatus errors
 
 The ideal heterogeneous recurrence needs the same Bell eigenvector and maximally mixed marginals. Hardware errors can violate both conditions. Instead, [robustness](robustness.md) compares complete flagged instruments and then the entire finite adaptive experiment before conditioning. This yields a sufficient accuracy requirement for any chosen finite target error. It permits a concrete precision budget without assuming that the accepted state remains isotropic under implementation errors.
