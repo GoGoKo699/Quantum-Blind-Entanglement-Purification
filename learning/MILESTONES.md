@@ -176,8 +176,8 @@ The one educational anchor is Michael A. Nielsen and Isaac L. Chuang, *Quantum C
 - **Central question:** Why do real multiplicity filters give no gain while the chiral choices do?
 - **Understanding target:** Interpret the chirality parameter of a general paired rank-one multiplicity filter, its zero value for real coefficients and the monotone fidelity gain up to its chiral maximum.
 - **Dependencies and story role:** M14 and M18. Isolate the mechanism from generic Schur projection and identify the exact optimization domain.
-- **Conceptual connection:** Maximization within this paired-filter family explains a consequential phase choice; it supplies no all-LOCC fidelity or success optimum.
-- **Source pointers:** N&C Chs. 2 and 8, complex amplitudes and operations; [full paired-filter family and optimization](../science/chirality.md); [architectural and chirality antecedents](../references/RELATED_WORK.md).
+- **Conceptual connection:** Distinguish the phase calculation from the all-LOCC bound. Explain why positivity after transposing one laboratory and the support at equality single out the chiral choices.
+- **Source pointers:** N&C Chs. 2 and 8, complex amplitudes and operations; [paired filters](../science/chirality.md), [why equality forces chirality](../science/three-pair-optimum.md#why-equality-forces-chirality), [architectural and chirality antecedents](../references/RELATED_WORK.md).
 
 ### M20 — Why the specimen onset is three
 
@@ -203,8 +203,8 @@ The one educational anchor is Michael A. Nielsen and Isaac L. Chuang, *Quantum C
 - **Central question:** How does pair-to-pair variation in the Pauli error axis affect accepted fidelity?
 - **Understanding target:** Relate the pooled accepted overlap and success probability to the dot products of the three error axes. Explain why rank-two inputs with mutually orthogonal error axes attain the exact worst fidelity given a common floor above one half.
 - **Dependencies and story role:** M03–M05 and M15–M18. Use the same local instrument on a source with anisotropic noise.
-- **Conceptual connection:** The geometry of the three axes determines the guarantee. The conditional fidelity at the worst axes still exceeds the common input fidelity.
-- **Source pointers:** N&C Chs. 2 and 8, Pauli operators and linear quantum operations. [Sharp fidelity floor](../science/anisotropic-noise.md).
+- **Conceptual connection:** The geometry of the three axes determines the guarantee. Explain why averaging the unnormalized fidelity gap over rotations of these worst axes yields a ceiling for every blind local instrument.
+- **Source pointers:** N&C Chs. 2 and 8, Pauli operators and linear quantum operations. [Sharp fidelity floor](../science/anisotropic-noise.md) and [three-pair converse](../science/three-pair-optimum.md).
 
 ### M23 — Recursion toward the same pure target
 
@@ -275,7 +275,7 @@ The one educational anchor is Michael A. Nielsen and Isaac L. Chuang, *Quantum C
 - **Central question:** What has the complete construction established, and which stronger conclusions remain unsupported?
 - **Understanding target:** Connect chiral multiplicity filtering to same-target gain for isotropic and Pauli-axis noise, the sharp heralded specimen onset, near-pure optimality, finite-budget preparation and apparatus requirements.
 - **Dependencies and story role:** M12–M29. Integrate the narrative from local phase choice to the global scientific proposition and its boundaries.
-- **Conceptual connection:** The proof of an optimal first-order infidelity coefficient applies at fixed block size. Optimal finite-noise success, minimum coherent memory and positive asymptotic yield require other comparisons.
+- **Conceptual connection:** The proof of an optimal first-order infidelity coefficient applies at fixed block size. Contrast the sharp three-pair optimum with the open tradeoff at lower fidelity, minimum coherent memory and positive asymptotic yield.
 - **Source pointers:** N&C Chs. 8, 9 and 12 support the foundational language; [scientific reading route](../science/README.md), [interpretation](../science/interpretation.md), [related work](../references/RELATED_WORK.md) and [verification boundary](../verification/README.md) connect the full account.
 
 [Repository](../README.md) · [Scientific reading route](../science/README.md)

@@ -39,3 +39,7 @@ Zhao et al., Appendix A, give cyclic symmetrization of the joint pairs. Their Eq
 Childs et al., [*Streaming quantum state purification*, Quantum **9**, 1603 (2025)](https://quantum-journal.org/papers/q-2025-01-21-1603/), use global swap-test recursion for unknown pure qudits and establish the corresponding final-error sample law. Here specimen cost is charged to two-party recurrence that keeps the physical target register. The construction uses familiar spin intertwiners and cyclic projection, with the project accounting for which virtual factor carries the target and which one is discarded.
 
 [Scientific reading route](../science/README.md) · [Bibliography](references.bib)
+
+## Optimal conditional fidelity
+
+Rozpędek et al., [*Optimizing practical entanglement distillation*](https://arxiv.org/abs/1803.10111), develop bounds on the fidelity and probability of successful distillation using relaxations of local operations. A partial transpose of an entire laboratory provides a related relaxation here. The [three-pair certificate](../science/three-pair-optimum.md) tests the orbit of the same unknown physical target on the output. Its two polynomial decompositions cover identical isotropic and heterogeneous inputs and identify the successful operations at equality. Neither a two-copy impossibility result nor a first-order comparison at zero noise fixes these finite-noise optima.

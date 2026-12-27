@@ -53,6 +53,12 @@ Finally connect a one-step gain to a finite usable procedure. The isotropic floo
 
 Nielsen and Chuang is the sole educational anchor. Primary research citations remain necessary: Zhao et al. supply the general two-copy obstruction; earlier Schur filtering and cross-copy chirality work supply relevant architecture and detection precedents. [Related work](../references/RELATED_WORK.md) records those comparisons and their distinct output promises.
 
-The fixed-block near-pure coefficient has a converse for general successful quantum operations. The finite-noise phase optimization concerns the specified paired-filter family. Specimen onset, minimum coherent-memory width, finite recursive cost and hardware requirements describe distinct resources. The [30-milestone map](MILESTONES.md) connects those quantities to the operational guarantees.
+The fixed-block near-pure coefficient has a converse for general successful quantum operations. The phase calculation treats a paired-filter family. The [three-pair optimum](../science/three-pair-optimum.md) extends the fidelity comparison to every local protocol. Specimen onset, minimum coherent-memory width, finite recursive cost and hardware requirements describe distinct resources. The [30-milestone map](MILESTONES.md) connects those quantities to the operational guarantees.
 
 [Learning entry point and worked example](README.md) · [Scientific reading route](../science/README.md)
+
+## From an operator sum to an upper bound
+
+Return to Chapters 2 and 8. Vectorize each successful product Kraus operator, putting the output index before the input index in each laboratory. The sum of the vector projectors is separable between laboratories. Taking the transpose of all Bob indices conjugates his vectors and keeps the sum positive. This explains why a partial transpose can certify a bound on local protocols.
+
+Now use the fidelity convention from §9.2. If an accepted state has unnormalized target overlap N and trace s, its conditional fidelity is N/s. To test a proposed ceiling F, average the linear gap F times s minus N. Try replacing this by an unweighted average of the ratios when success depends on the target. Which step in the matrix proof would cease to be linear? Follow the [two worst-case tests](../science/three-pair-optimum.md#keep-acceptance-inside-the-average) to see how the project handles this dependence.
